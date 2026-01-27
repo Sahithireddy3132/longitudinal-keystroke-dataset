@@ -1,0 +1,71 @@
+Instance,ID,Name,Age,Occupation,Place,Mean Hold Time,Typing Speed (WPM),Typing Accuracy,Prediction Label,Confidence,Prob: Control,Prob: PD
+1,695a6b63,Habeeb,21,Student,Hyderabad,86.12,41.67,1,Control,Very High,0.954,0.046
+2,695ca663,Allari Snehith,19,Student,Hyderabad,80.23,45.23,0.9603,Control,Very High,0.96,0.04
+3,695cacea,Raju,55,Teacher,Hyderabad,86.72,23.73,0.2857,Parkinson's,High,0.132,0.868
+4,695cb663,Vijayakumar,45,Faculty,Hyderabad,76.68,36.55,0.9762,Control,Very High,0.987,0.013
+5,new0006,Anjali Desai,47,Engineer,Hyderabad,125.92,28,0.628,Parkinson's,Very High,0.08,0.92
+6,696c9dd4,Sahithi Reddy,20,Student,Hyderabad,83.22,50.6,0.8095,Control,Very High,0.957,0.043
+7,696c9f50,Venkat Reddy,50,Principal,Nalgonda,125.18,23.16,1,Parkinson's,Medium,0.431,0.569
+8,696ca118,Vikranth Reddy,24,Software,Hyderabad,81.6,58.07,0.9762,Control,Very High,0.998,0.002
+9,6970b0c7,Vijayakumar.CH,45,Asst. Prof,Hyderabad,92.21,37.95,0.9603,Control,Very High,0.944,0.056
+10,6970b194,Gnana Prakash,40,Asst. Prof,Hyderabad,127.68,24,0.9762,Control,Medium,0.554,0.446
+11,6970b274,Katyayani,39,Asst. Prof,Hyderabad,96.95,39.05,0.9762,Control,Very High,0.965,0.035
+12,6970ccd0,Mohana,20,Student,Hyderabad,93.82,39.08,0.619,Control,Very High,0.748,0.252
+13,6970cdcf,Yuvana,19,Student,Hyderabad,97.17,38.93,0.9603,Control,Very High,0.982,0.018
+14,6970ce9a,Yogitha,20,Student,Hyderabad,113.37,34.17,0.5317,Control,Medium,0.554,0.446
+15,6970d16a,Pranaya Patel,21,Student,Siddipet,79.14,37.45,0.4444,Control,Medium,0.632,0.368
+16,6970d280,Chetana,19,Student,Hyderabad,79.77,52.55,0.8333,Control,Very High,0.978,0.022
+17,6970eee5,Akshara Akula,19,Student,Mancherial,138.13,31.52,0.6429,Control,Medium,0.521,0.479
+18,6970eee6,Sahith Gupta,28,Software Engineer,Nalgonda,96.16,38.66,0.8287,Control,Very High,0.912,0.088
+19,6970eee7,Raju,35,Faculty,Hyderabad,72.47,48.91,0.7093,Control,High,0.781,0.219
+20,6970eee8,Rohan ,32,Lecturer,Hyderabad,119.8,32.64,0.731,Control,Medium,0.619,0.381
+21,6970eee9,Aditya ,21,Student,Hyderabad,107.1,47.53,0.6942,Control,High,0.717,0.283
+22,6970eee10,Sunil Varma,23,Student,Mancherial,107.56,44.9,0.897,Control,Very High,0.945,0.055
+23,6970eee11,Krishna Singh,21,Teacher,Siddipet,115.43,35.82,0.9205,Control,High,0.882,0.118
+24,6970eee12,Rohan Nair,21,Faculty,Hyderabad,122.92,47.2,1,Control,Very High,0.991,0.009
+25,6970eee13,Pranay Varma,36,influencer,Hyderabad,62.13,38.97,0.9353,Control,Medium,0.699,0.301
+26,6970eee14,Deeksha,18,Student,Adilabad,92.81,44.77,0.9493,Control,High,0.849,0.151
+27,6970eee15,Aarav Akula,22,Student,Karimnagar,107.17,31.21,0.9412,Control,Medium,0.631,0.369
+28,6970eee16,Priyanka,34,Engineer,Hyderabad,88.68,32.33,0.8098,Parkinson's,Medium,0.327,0.673
+29,6970eee17,Sathish,49,Doctor,Hyderabad,123.76,27.3,0.4597,Parkinson's,High,0.202,0.798
+30,6970eee18,Vinay Kumar,30,Developer,Nalgonda,85.22,28.77,0.6654,Control,Medium,0.586,0.414
+31,6970eee19,Akshatha,23,Student,Adilabad,88.9,29.27,0.7232,Control,Very High,0.907,0.093
+32,6970eee20,Priya ,31,Interior Designer,Hyderabad,100.23,44.67,0.5565,Control,High,0.846,0.154
+33,6970eee21,Arjun,21,Student,Nalgonda,62.98,39.27,0.8952,Control,Very High,0.927,0.073
+34,6970eee22,Mohan,24,Student,Khammam,103.78,26.43,0.5225,Control,High,0.723,0.277
+35,6970eee23,Mohith,18,Student,Hyderabad,54.08,39.32,0.9792,Control,High,0.879,0.121
+36,6970eee24,krishna,28,Student,Adilabad,105.84,36.28,0.7422,Control,Very High,0.958,0.042
+37,6970eee25,Rahul ,25,Student,Hyderabad,98.19,46.92,0.5727,Control,Very High,0.892,0.108
+38,6970eee26,Kavya reddy,22,Software Engineer,Hyderabad,83.28,23.39,0.7871,Control,Very High,0.934,0.066
+39,6970eee27,Akshith,18,Student,Hyderabad,91.97,34.82,0.5845,Control,High,0.751,0.249
+40,6970eee28,Prakash,47,Assistant Professor,Hyderabad,103.08,24.99,0.4223,Parkinson's,Very High,0.026,0.974
+41,6970eee29,Aishwarya ,46,Principal,Hyderabad,101.02,26.28,1,Parkinson's,High,0.247,0.753
+42,6970eee30,Lakshmi ,23,Student,Hyderabad,108.89,43.98,0.9326,Control,Very High,0.958,0.042
+43,6970eee31,Chetan Rao,23,Student,Hyderabad,84.32,42.54,0.6989,Control,High,0.832,0.168
+44,6970eee32,Krishna Reddy,49,Faculty,Hyderabad,132.58,25.31,0.8534,Parkinson's,Very High,0.082,0.918
+45,6970eee33,Vihaan ,23,Student,Hyderabad,87.76,35.76,0.9094,Control,Very High,0.967,0.033
+46,6970eee34,Nitya,30,Principal,Hyderabad,122.7,34.36,0.6722,Control,Very High,0.869,0.131
+47,6970eee35,Aarav,58,Principal,Hyderabad,136.15,23.5,0.3822,Parkinson's,High,0.188,0.812
+48,6970eee36,Rama Raju,24,Assistant Professor,Warangal,95.23,45.8,0.5232,Control,Very High,0.912,0.088
+49,6970eee37,Snehin,39,Assistant Professor,Siddipet,121.87,32.67,0.7763,Control,Very High,0.945,0.055
+50,6970eee38,Katyayani Bhat,28,Student,Karimnagar,89.42,55.06,0.8825,Control,Medium,0.501,0.499
+51,6970eee39,Prashanth,47,Designer,Karimnagar,107.09,23.95,0.6303,Parkinson's,Medium,0.499,0.501
+52,6970eee40,Sunil Kumar,48,Manager,Adilabad,106.22,29.71,0.5794,Control,Very High,0.981,0.019
+53,6970eee41,Sunitha,51,Computer Operator,Hyderabad,73.13,19.31,0,Parkinson's,High,0.289,0.711
+54,6970eee42,Vihaan Reddy,12,Teacher,Hyderabad,117.36,26.63,0.7954,Parkinson's,Medium,0.47,0.53
+55,6970eee43,Rahul Prakash,18,Student,Hyderabad,119.84,43.93,0.9814,Control,Medium,0.649,0.351
+56,6970eee44,Bharath,32,Bussiness,Hyderabad,97.74,48.76,0.6858,Control,Medium,0.614,0.386
+57,6970eee45,Lakshmi Prakash,18,Student,Hyderabad,131.1,57.25,0.9751,Control,Medium,0.698,0.302
+58,6970eee46,Aruna,46,Faculty,Hyderabad,84.8,24.37,0.2258,Parkinson's,Medium,0.402,0.598
+59,6970eee47,Arjun ,33,Analyst,Hyderabad,100.9,45.78,0.7393,Control,Medium,0.696,0.304
+60,6970eee48,Vijaya,50,Warden,Hyderabad,73.37,24.55,0.986,Parkinson's,Very High,0,1
+61,6970eee49,Ram Mohan,23,Consultant,Hyderabad,109.59,65.11,0.9502,Control,High,0.899,0.101
+62,6970eee50,Yogesh,47,Lecturer,Hyderabad,106.59,28.39,0.4629,Parkinson's,Very High,0,1
+63,6970eee51,Lahari,29,Faculty,Nalgonda,103.44,42.61,1,Control,High,0.737,0.263
+64,6970eee52,Rohan ,23,Student,Hyderabad,112.79,54.22,0.4935,Control,High,0.824,0.176
+65,6970eee53,Varun,55,Engineer,Hyderabad,165.28,24.47,0.2946,Parkinson's,High,0.242,0.758
+66,6970eee54,Vishesh,28,Student,Khammam,51.19,37.15,0.778,Control,Very High,0.956,0.044
+67,6970eee55,Pooja ,18,Student,Medak,123.74,62.56,0.6536,Control,Very High,0.972,0.028
+68,6970eee56,Chaitanya,23,Student,Medak,77.9,60.41,0.7351,Control,High,0.77,0.23
+69,6970eee57,Harshith,18,Student,Adilabad,96.96,28.22,1,Control,Medium,0.622,0.378
+70,6970eee58,Ram Reddy,68,Retired Lecturer,Hyderabad,110.05,40.11,0.4664,Control,Medium,0.542,0.458
